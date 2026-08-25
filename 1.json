@@ -1,0 +1,5 @@
+{
+    "name": "Swarm",
+    "description": "Swarm image test",
+    "image": "bzz://swarm-devrel.eth/assets/swarm-logo.svg"
+}
